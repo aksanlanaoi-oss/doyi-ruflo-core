@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Penghitung progres ledger Doyi + Ruflo (orisinal, Node stdlib saja).
+// Penghitung progres ledger Ruflo Agent Core (orisinal, Node stdlib saja).
 // Membaca ledger JSON dan mencetak persen selesai per peran dan total.
 'use strict';
 const fs = require('fs');
