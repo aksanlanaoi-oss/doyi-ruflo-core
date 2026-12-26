@@ -1,22 +1,20 @@
-# Scripts doyi-ruflo-core
+# Script Ruflo Agent Core
 
-Semua script orisinal tulisan Doyi, stdlib saja, tanpa API key, tanpa
-telemetri, tanpa dependensi baru. Python memakai
-`python3` (python3 sistem VM ini
-stdlib-nya tidak lengkap). JavaScript memakai Node lokal workspace
-`node`.
+Semua script orisinal, stdlib saja, tanpa API key dan tanpa telemetri.
+Python 3.11+ dan Node.js 20+ disarankan.
 
-| Script | Bahasa | Gunanya | Contoh |
+| Script | Bahasa | Fungsi | Contoh |
 |---|---|---|---|
-| `ruflo-aman.sh` | shell | Wrapper aman salinan dari skill induk ruflo, disesuaikan: telemetri mati lewat env, tolak perintah berbahaya, matikan daemon/MCP sesudah perintah | `scripts/ruflo-aman.sh --version` |
-| `doyi_ruflo_plan.py` | Python | Perencana ledger: sub-tugas JSON menjadi rencana perintah wrapper, mode kering default, eksekusi hanya dengan `--eksekusi` | lihat SKILL.md |
-| `periksa_ledger.py` | Python | Pemeriksa ledger: hitung status task di proyek dan cocokkan rencana JSON | `--proyek <folder> --rencana references/contoh-ledger.json` |
-| `laporan_bos.py` | Python | Laporan ringkas Bahasa Indonesia untuk Bos (pemilik) dari ledger JSON | `--ledger references/contoh-ledger.json` |
-| `cek_kebersihan.py` | Python | Pastikan tidak ada proses ruflo/claude-flow tersisa dan config proyek tidak persisten | `--proyek <folder>` |
-| `validasi_rencana.js` | JavaScript | Validator rencana tugas JSON: peran sah, judul jelas, bukti selesai wajib | `node scripts/validasi_rencana.js references/contoh-ledger.json` |
-| `progres_ledger.js` | JavaScript | Penghitung progres selesai per peran dan total | `node scripts/progres_ledger.js references/contoh-ledger.json` |
-| `format_laporan.js` | JavaScript | Formatter ledger JSON menjadi tabel markdown | `node scripts/format_laporan.js references/contoh-ledger.json` |
+| `ruflo_plan.py` | Python | rencana ledger, routing peran, estimasi RAM/lane, antrean maks 3; mode kering default | `--proyek ./ledger/contoh --tugas '[...]'` |
+| `periksa_ledger.py` | Python | periksa struktur dan status ledger JSON | `--ledger references/contoh-ledger.json` |
+| `laporan_pemilik.py` | Python | laporan ringkas untuk pemilik | `--ledger references/contoh-ledger.json` |
+| `cek_kebersihan.py` | Python | pastikan tidak ada daemon/MCP Ruflo tersisa | tanpa argumen |
+| `validasi_skill.py` | Python | validator struktur skill sederhana | folder skill |
+| `validasi_rencana.js` | JavaScript | validator rencana tugas dan katalog 60 peran | `references/contoh-ledger.json` |
+| `progres_ledger.js` | JavaScript | hitung progres ledger | `references/contoh-ledger.json` |
+| `format_laporan.js` | JavaScript | formatter laporan markdown | `references/contoh-ledger.json` |
+| `ruflo-aman.sh` | Shell | wrapper Ruflo: telemetri mati, tolak perintah berbahaya, matikan daemon/MCP sesudah perintah | `scripts/ruflo-aman.sh --version` |
 
-Template rencana ada di `template-rencana-tugas.json`. Contoh ledger
-nyata tiga pekerjaan pemilik ada di `contoh-ledger.json`. Bukti uji
-integrasi ada di `bukti-ledger.md`.
+Wrapper mencari `ruflo` di PATH atau variabel `RUFLO_BIN`. Bila Ruflo
+belum terinstall, wrapper berhenti dengan pesan cara install, bukan
+gagal diam-diam.
