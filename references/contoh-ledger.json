@@ -1,28 +1,27 @@
 {
- "catatan": "Contoh ledger generik tiga pekerjaan selesai, dicatat dan ditutup di Ruflo lokal tanpa API key. Yang bekerja adalah koordinator dan subagent; Ruflo mencatat dan mengarahkan.",
- "proyek": "uji-doyi-ruflo-core",
- "tanggal": "2026-12-26",
+ "catatan": "Contoh ledger generik tiga pekerjaan selesai. Yang bekerja adalah koordinator dan agent pengguna; Ruflo mencatat dan mengarahkan.",
+ "proyek": "contoh-ruflo-agent-core",
  "tugas": [
   {
-   "bukti": "file video hasil + loudness terukur",
    "id": "task-contoh-1",
-   "judul": "Edit video contoh tanpa efek tambahan",
-   "peran": "editor video",
-   "status": "completed"
-  },
-  {
-   "bukti": "file hasil + skor template watermark turun ke 0",
-   "id": "task-contoh-2",
-   "judul": "Hapus watermark video milik sendiri",
-   "peran": "editor video",
-   "status": "completed"
-  },
-  {
-   "bukti": "versi terbaca ruflo v3.88.1, MCP stdio 400 tool, tanpa API key",
-   "id": "task-contoh-3",
-   "judul": "Install Ruflo 3.88.1 lokal",
+   "judul": "Buat fitur ekspor laporan CSV",
    "peran": "coder",
-   "status": "completed"
+   "status": "completed",
+   "bukti": "file hasil + tes ekspor lolos"
+  },
+  {
+   "id": "task-contoh-2",
+   "judul": "Riset tiga opsi pustaka grafik",
+   "peran": "researcher",
+   "status": "completed",
+   "bukti": "tabel perbandingan lisensi dan ukuran"
+  },
+  {
+   "id": "task-contoh-3",
+   "judul": "Tinjau hasil sebelum rilis",
+   "peran": "reviewer",
+   "status": "completed",
+   "bukti": "daftar klaim lolos dan ditolak"
   }
  ]
 }
