@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Wrapper aman Ruflo untuk Muse.
+# Wrapper aman Ruflo untuk agent AI mana pun.
 # - Telemetri/skills.sh dimatikan lewat env. Set RUFLO_BIN bila biner Ruflo tidak ada di PATH.
 # - Menolak subcommand yang butuh kredensial, spend, jaringan keluar,
 #   atau proses persisten.
@@ -14,8 +14,9 @@ export CI=1
 export NO_COLOR=1
 export TERM=dumb
 
-if [ ! -x "$RUFLO_BIN" ]; then
-  echo "Ruflo belum terinstall di $RUFLO_BIN" >&2
+if ! command -v "$RUFLO_BIN" >/dev/null 2>&1 && [ ! -x "$RUFLO_BIN" ]; then
+  echo "Ruflo belum ditemukan (RUFLO_BIN=$RUFLO_BIN)." >&2
+  echo "Install Ruflo dari repo resminya https://github.com/ruvnet/ruflo (mis. npm install -g ruflo), lalu pastikan 'ruflo' ada di PATH atau set RUFLO_BIN=/path/ke/ruflo." >&2
   exit 1
 fi
 
