@@ -1,1 +1,17 @@
-[{"bukti":"[ISI: file, link, atau angka QC yang diverifikasi Doyi]","judul":"[ISI: hasil akhir yang bisa dinilai, bukan aktivitas kabur]","peran":"editor video"},{"bukti":"[ISI: keluaran tes atau pengukuran]","judul":"[ISI: pemeriksaan yang membuktikan hasil di atas benar]","peran":"tester"},{"bukti":"[ISI: daftar klaim yang lolos dan yang ditolak]","judul":"[ISI: peninjauan klaim sebelum lapor ke Bos (pemilik)]","peran":"reviewer"}]
+[
+ {
+  "peran": "coder",
+  "judul": "[ISI: hasil akhir yang bisa dinilai]",
+  "bukti": "[ISI: keluaran tes atau file hasil]"
+ },
+ {
+  "peran": "tester",
+  "judul": "[ISI: pemeriksaan yang membuktikan hasil benar]",
+  "bukti": "[ISI: hasil tes]"
+ },
+ {
+  "peran": "reviewer",
+  "judul": "[ISI: peninjauan sebelum laporan pemilik]",
+  "bukti": "[ISI: daftar temuan]"
+ }
+]
