@@ -1,0 +1,28 @@
+{
+ "catatan": "Contoh ledger generik tiga pekerjaan selesai, dicatat dan ditutup di Ruflo lokal tanpa API key. Yang bekerja adalah koordinator dan subagent; Ruflo mencatat dan mengarahkan.",
+ "proyek": "uji-doyi-ruflo-core",
+ "tanggal": "2026-12-26",
+ "tugas": [
+  {
+   "bukti": "file video hasil + loudness terukur",
+   "id": "task-contoh-1",
+   "judul": "Edit video contoh tanpa efek tambahan",
+   "peran": "editor video",
+   "status": "completed"
+  },
+  {
+   "bukti": "file hasil + skor template watermark turun ke 0",
+   "id": "task-contoh-2",
+   "judul": "Hapus watermark video milik sendiri",
+   "peran": "editor video",
+   "status": "completed"
+  },
+  {
+   "bukti": "versi terbaca ruflo v3.88.1, MCP stdio 400 tool, tanpa API key",
+   "id": "task-contoh-3",
+   "judul": "Install Ruflo 3.88.1 lokal",
+   "peran": "coder",
+   "status": "completed"
+  }
+ ]
+}
