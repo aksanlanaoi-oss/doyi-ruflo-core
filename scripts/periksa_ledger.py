@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pemeriksa ledger Ruflo Doyi (orisinal, stdlib saja).
+"""Pemeriksa ledger Ruflo koordinator (orisinal, stdlib saja).
 
 Membaca daftar task dari proyek ledger lewat wrapper aman skill ini,
 menghitung statusnya, dan memeriksa sub-tugas rencana JSON (bila diberikan)
