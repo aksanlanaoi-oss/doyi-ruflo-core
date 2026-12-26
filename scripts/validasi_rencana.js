@@ -1,7 +1,7 @@
 #!/usr/bin/env node
-// Validator rencana tugas JSON Doyi + Ruflo (orisinal, Node stdlib saja).
+// Validator rencana tugas JSON Ruflo Agent Core (orisinal, Node stdlib saja).
 // Memeriksa tiap sub-tugas punya peran, judul, dan bukti selesai;
-// memperingatkan judul ambigu dan peran di luar peta routing Doyi.
+// memperingatkan judul ambigu dan peran di luar peta routing koordinator.
 'use strict';
 const fs = require('fs');
 
@@ -35,11 +35,11 @@ function main() {
       return;
     }
     if (!PERAN_SAH.includes(String(t.peran).toLowerCase())) {
-      console.log(`${label} '${t.judul}': peran '${t.peran}' di luar peta routing Doyi.`);
+      console.log(`${label} '${t.judul}': peran '${t.peran}' di luar peta routing koordinator.`);
       masalah++;
     }
     if (!t.bukti) {
-      console.log(`${label} '${t.judul}': belum ada bukti selesai, Doyi tidak bisa memverifikasi.`);
+      console.log(`${label} '${t.judul}': belum ada bukti selesai, koordinator tidak bisa memverifikasi.`);
       masalah++;
     }
     if (String(t.judul).trim().split(/\s+/).length < 3) {
