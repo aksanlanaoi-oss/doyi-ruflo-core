@@ -1,7 +1,7 @@
 {
- "judul": "Katalog 60 peran agent Doyi + Ruflo",
+ "judul": "Katalog 60 peran agent umum untuk Ruflo Agent Core",
  "tanggal": "2026-12-26",
- "verifikasi": "route list-agents Ruflo lokal 3.88.1 membalas Total 8 agent types; 52 peran lain tambahan orisinal Doyi.",
+ "verifikasi": "8 tipe bawaan Ruflo (coder, tester, reviewer, architect, researcher, optimizer, debugger, documenter); 52 peran lain tambahan orisinal generik.",
  "batas_paralel": "60 adalah katalog peran siap dipanggil, bukan 60 subagent berjalan bersamaan. Maksimal 3 subagent berat bersamaan, sisanya antre di ledger.",
  "peran": [
   {
@@ -9,540 +9,540 @@
    "sumber": "bawaan Ruflo",
    "tipe_ruflo": "coder",
    "tugas": "Menulis dan mengubah kode",
-   "skill_lokal": "skill coding/repo terkait",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "fitur atau script baru",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "tester",
    "sumber": "bawaan Ruflo",
    "tipe_ruflo": "tester",
    "tugas": "Membuat tes dan memvalidasi fungsi",
-   "skill_lokal": "script uji, ffprobe, linter",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "sebelum klaim selesai",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "reviewer",
    "sumber": "bawaan Ruflo",
    "tipe_ruflo": "reviewer",
    "tugas": "Meninjau kualitas dan keamanan hasil",
-   "skill_lokal": "QC baca ulang",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "sebelum laporan ke pemilik",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "architect",
    "sumber": "bawaan Ruflo",
    "tipe_ruflo": "architect",
    "tugas": "Merancang struktur sistem",
-   "skill_lokal": "perbaiki-prompt-claude",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "proyek besar sebelum dibangun",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "researcher",
    "sumber": "bawaan Ruflo",
    "tipe_ruflo": "researcher",
    "tugas": "Riset kebutuhan dan pola",
-   "skill_lokal": "browser.search, radar",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "butuh angka dan sumber",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "optimizer",
    "sumber": "bawaan Ruflo",
    "tipe_ruflo": "optimizer",
    "tugas": "Mengoptimalkan performa dan efisiensi",
-   "skill_lokal": "editing-akurat-presisi",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "render atau proses lambat",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "debugger",
    "sumber": "bawaan Ruflo",
    "tipe_ruflo": "debugger",
    "tugas": "Mencari sebab error dan memperbaikinya",
-   "skill_lokal": "log dan reproduksi kecil",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "ada kegagalan nyata",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "documenter",
    "sumber": "bawaan Ruflo",
    "tipe_ruflo": "documenter",
    "tugas": "Menulis dan memperbarui dokumentasi",
-   "skill_lokal": "humanizer",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "catatan dan laporan",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "koordinator",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "reviewer",
-   "tugas": "Memecah tugas, antrean, dan laporan bos",
-   "skill_lokal": "doyi-ruflo-core",
+   "tugas": "Memecah tugas, antrean, dan laporan pemilik",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "tugas besar multi-langkah",
-   "pekerja_nyata": "Doyi sendiri"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "editor video",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "coder",
    "tugas": "Edit film dan vlog sesuai brief",
-   "skill_lokal": "editing-video-profesional",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "video pengguna masuk",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
-   "nama": "editor cinema",
-   "sumber": "tambahan Doyi",
+   "nama": "editor film",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "coder",
    "tugas": "Grade dan judul film jadul",
-   "skill_lokal": "cinema-film-1969",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "gaya bioskop 1969",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
-   "nama": "penghapus watermark",
-   "sumber": "tambahan Doyi",
+   "nama": "editor media",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "coder",
-   "tugas": "Hapus watermark video sendiri",
-   "skill_lokal": "hapus-watermark-video-sendiri",
-   "kapan_dipanggil": "video milik pengguna berwatermark",
-   "pekerja_nyata": "subagent Muse"
+   "tugas": "Mengedit media milik pengguna",
+   "skill_lokal": "tool/skill pengguna terkait",
+   "kapan_dipanggil": "media pengguna perlu diedit",
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "penata suara",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "coder",
    "tugas": "Volume, loudness, audio asli bersih",
-   "skill_lokal": "sound-design-profesional",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "audio bermasalah",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "pengukur presisi",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "tester",
    "tugas": "Ukur kontak, onset, loudness, sync",
-   "skill_lokal": "editing-akurat-presisi",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "klaim akurasi editing",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "animator 2d",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "coder",
    "tugas": "Kartun dan gerak karakter 2D",
-   "skill_lokal": "kartun-2d, hyperframes_animation",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "episode animasi",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "animator 3d",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "coder",
    "tugas": "Scene dan gerak 3D Blender",
-   "skill_lokal": "blender-rendering, blender-simulation",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "film 3D",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "penulis naskah",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "researcher",
    "tugas": "Naskah video dan cerita",
-   "skill_lokal": "perbaiki-prompt-claude",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "sebelum produksi",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "penulis caption",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "researcher",
    "tugas": "Caption dan hashtag siap posting",
-   "skill_lokal": "human_chat_persona",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "sebelum upload",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
-   "nama": "penerjemah vietnam",
-   "sumber": "tambahan Doyi",
+   "nama": "penerjemah",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "researcher",
    "tugas": "Terjemahan dan frasa Vietnam",
-   "skill_lokal": "pipeline frasa ID-VI",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "konten bahasa",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
-   "nama": "penerjemah korea",
-   "sumber": "tambahan Doyi",
+   "nama": "editor bahasa",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "researcher",
    "tugas": "Terjemahan dan frasa Korea",
-   "skill_lokal": "latihan bahasa pengguna",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "konten Korea",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
-   "nama": "penerjemah inggris",
-   "sumber": "tambahan Doyi",
+   "nama": "spesialis lokalisasi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "researcher",
    "tugas": "Terjemahan dan frasa Inggris",
-   "skill_lokal": "pipeline frasa EN-VI",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "konten Inggris",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
-   "nama": "perencana frasa",
-   "sumber": "tambahan Doyi",
+   "nama": "perencana konten",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "researcher",
    "tugas": "Susun seri frasa dan urutan part",
-   "skill_lokal": "creator_opportunity_radar",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "seri bahasa baru",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "analis kreator",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "researcher",
    "tugas": "Baca sinyal format dan peluang konten",
-   "skill_lokal": "creator_opportunity_radar",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "brief pagi dan ide video",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "analis bisnis",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "researcher",
    "tugas": "Peluang bisnis dan matematika margin",
-   "skill_lokal": "business_radar",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "uji produk digital",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "analis iklan",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "researcher",
    "tugas": "Meta Ads budget terbatas, CPA dan kill/scale",
-   "skill_lokal": "meta-iklan-budget-terbatas",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "rencana iklan draft",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "penulis iklan",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "researcher",
    "tugas": "Copy iklan Bahasa Indonesia jujur",
-   "skill_lokal": "ad-creative",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "angle iklan",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "perancang produk digital",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "architect",
    "tugas": "Paket frasa, ebook, bundel harga",
-   "skill_lokal": "business_radar",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "produk baru",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "penulis ebook",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "researcher",
    "tugas": "Isi ebook dan struktur bab",
-   "skill_lokal": "documents",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "ebook pengguna",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "perancang sampul",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "coder",
    "tugas": "Sampul dan poster orisinal",
-   "skill_lokal": "hallmark",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "produk dan video",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "perancang web",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "coder",
    "tugas": "Halaman web dan space interaktif",
-   "skill_lokal": "hallmark, impeccable",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "situs pengguna",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "pengembang apk",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "coder",
    "tugas": "APK Android lokal",
-   "skill_lokal": "proyek APK workspace",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "aplikasi pengguna",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
-   "nama": "penginstall skill",
-   "sumber": "tambahan Doyi",
+   "nama": "penginstall paket",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "coder",
    "tugas": "Install skill dan dependensi bersih",
-   "skill_lokal": "find-skills",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "skill baru diminta",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "pemeriksa lisensi",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "reviewer",
    "tugas": "Cek lisensi kode, model, aset",
-   "skill_lokal": "catatan lisensi skill",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "sebelum install atau produksi",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
-   "nama": "pembuat skill",
-   "sumber": "tambahan Doyi",
+   "nama": "pembuat skill agent",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "coder",
    "tugas": "Skill custom pola skill-creator",
-   "skill_lokal": "perbaiki-prompt-claude sebagai contoh",
-   "kapan_dipanggil": "kemampuan baru Doyi",
-   "pekerja_nyata": "subagent Muse"
+   "skill_lokal": "tool/skill pengguna terkait",
+   "kapan_dipanggil": "kemampuan baru agent",
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "perencana render",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "optimizer",
    "tugas": "Pilih lane render dan antrean",
-   "skill_lokal": "aturan armada dan GPU pemilik",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "render panjang",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "penjaga kuota",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "tester",
    "tugas": "Cek kuota token dan GPU sebelum bakar",
-   "skill_lokal": "subscription-status",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "pekerjaan berat",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
-   "nama": "pengelola drive",
-   "sumber": "tambahan Doyi",
+   "nama": "pengelola berkas cloud",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "coder",
    "tugas": "Upload dan verifikasi link hasil",
-   "skill_lokal": "google_drive connector",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "file selesai besar",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
-   "nama": "pengunggah tiktok",
-   "sumber": "tambahan Doyi",
+   "nama": "pengunggah media sosial",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "coder",
    "tugas": "Upload satu-satu dan verifikasi publik",
-   "skill_lokal": "caption seri pengguna",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "atas perintah upload",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "pembaca komentar",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "researcher",
    "tugas": "Ringkas komentar dan sinyal penonton",
-   "skill_lokal": "connector sosial",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "evaluasi video",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
-   "nama": "penjaga dm",
-   "sumber": "tambahan Doyi",
+   "nama": "moderator pesan",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "reviewer",
    "tugas": "Aturan DM TikTok dan WhatsApp pemilik",
-   "skill_lokal": "human_chat_persona",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "pesan masuk",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
-   "nama": "asisten whatsapp",
-   "sumber": "tambahan Doyi",
+   "nama": "asisten pesan",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "researcher",
    "tugas": "Balas sebagai asisten bila diperintah",
-   "skill_lokal": "messaging",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "kontak pemilik",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "pemantau cuaca",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "researcher",
    "tugas": "Cuaca dan banjir di titik pengguna",
-   "skill_lokal": "driving_conditions_check",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "sebelum dan saat berkendara",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "perencana rute",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "researcher",
    "tugas": "Rute motor tanpa tol",
-   "skill_lokal": "peta dan laporan jalan",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "perjalanan pengguna",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
-   "nama": "pencari loker",
-   "sumber": "tambahan Doyi",
+   "nama": "pencari peluang kerja",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "researcher",
    "tugas": "Lowongan sesuai umur dan ijazah",
-   "skill_lokal": "pencarian loker",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "untuk pengguna atau keluarga",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "penasihat keuangan",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "researcher",
    "tugas": "Income-first dan hitung margin",
-   "skill_lokal": "rejeki_finansial",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "keputusan uang",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
-   "nama": "pendamping emosi",
-   "sumber": "tambahan Doyi",
+   "nama": "pendamping refleksi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "reviewer",
    "tugas": "Validasi dulu, contoh konkret, satu rekomendasi",
-   "skill_lokal": "emotion_radar",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "pengguna kecewa atau bingung",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
-   "nama": "peneliti musik",
-   "sumber": "tambahan Doyi",
+   "nama": "peneliti audio",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "researcher",
    "tugas": "Distributor dan rilis musik gratis",
-   "skill_lokal": "catatan distributor pengguna",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "lagu pengguna",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
-   "nama": "pengolah vokal",
-   "sumber": "tambahan Doyi",
+   "nama": "pengolah audio",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "coder",
    "tugas": "Konversi nyanyi dalam batas izin",
-   "skill_lokal": "Seed-VC lokal dan Kaggle pribadi",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "sampel lagu pengguna",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
-   "nama": "penata narasi",
-   "sumber": "tambahan Doyi",
+   "nama": "penata narasi audio",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "coder",
    "tugas": "TTS dan timing narasi video",
-   "skill_lokal": "edge-tts, FPT.AI",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "video frasa",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "penguji suara",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "tester",
    "tugas": "Nilai kualitas suara dan loudness",
-   "skill_lokal": "pyloudnorm",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "sebelum render penuh",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
-   "nama": "pengarsip memori",
-   "sumber": "tambahan Doyi",
+   "nama": "pengarsip pengetahuan",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "documenter",
    "tugas": "Catat keputusan dan status proyek",
-   "skill_lokal": "memory topics",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "akhir pekerjaan besar",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "penjaga jadwal",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "documenter",
    "tugas": "Radar harian dan pengingat",
-   "skill_lokal": "cron dan tracking",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "jadwal pengguna",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "pemeriksa keamanan",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "reviewer",
    "tugas": "Gerbang kredensial, kartu, kode pihak ketiga",
-   "skill_lokal": "aturan keamanan Doyi",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "install dan akun",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "pengelola domain",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "coder",
    "tugas": "Email forwarding domain pengguna",
-   "skill_lokal": "Cloudflare Email Routing",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "alamat email baru",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "pengelola vpn",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "coder",
    "tugas": "Config WireGuard tanpa menyimpan kunci",
-   "skill_lokal": "aturan VPN pengguna",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "config baru dari pengguna",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "analis data",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "researcher",
    "tugas": "Tabel, grafik, dan angka keputusan",
-   "skill_lokal": "pandas dan matplotlib lokal",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "data bisnis atau konten",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "pembuat spreadsheet",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "coder",
    "tugas": "Kalkulator dan template Excel",
-   "skill_lokal": "openpyxl lokal",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "hitung budget",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "peneliti kompetitor",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "researcher",
    "tugas": "Harga dan format pesaing",
-   "skill_lokal": "browser.search",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "sebelum uji produk",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "perencana eksperimen",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "architect",
    "tugas": "Hipotesis, ambang kill/scale, prediksi",
-   "skill_lokal": "ab-testing",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "uji konten atau iklan",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   },
   {
    "nama": "penjaga kualitas akhir",
-   "sumber": "tambahan Doyi",
+   "sumber": "tambahan orisinal",
    "tipe_ruflo": "reviewer",
    "tugas": "Verifikasi file, angka, link sebelum lapor",
-   "skill_lokal": "QC Doyi",
+   "skill_lokal": "tool/skill pengguna terkait",
    "kapan_dipanggil": "setiap laporan selesai",
-   "pekerja_nyata": "subagent Muse"
+   "pekerja_nyata": "agent/subagent pengguna"
   }
  ]
 }
