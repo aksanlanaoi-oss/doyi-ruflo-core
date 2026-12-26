@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validator skill orisinal Doyi (stdlib saja).
+"""Validator skill orisinal koordinator (stdlib saja).
 
 Memeriksa frontmatter SKILL.md (name, description), nama folder cocok,
 deskripsi cukup jelas, dan file scripts/references yang disebut ada.
@@ -42,7 +42,7 @@ def main() -> int:
         for x in masalah:
             print(" -", x)
         return 1
-    print(f"Skill valid menurut validator orisinal Doyi: {folder.name} "
+    print(f"Skill valid menurut validator orisinal: {folder.name} "
           f"(frontmatter, nama folder, deskripsi, rujukan file lolos)")
     return 0
 
